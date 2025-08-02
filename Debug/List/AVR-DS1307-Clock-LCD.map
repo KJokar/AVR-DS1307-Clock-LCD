@@ -1,0 +1,51 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+st                                                                                0x0260      16
+days_of_week                                                                      0x0270      28
+tick_100ms                                                                        0x028C       1
+_base_y                                                                           0x028D       4
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+h                                                                                 R5           1
+m                                                                                 R4           1
+s                                                                                 R7           1
+day                                                                               R6           1
+date                                                                              R9           1
+month                                                                             R8           1
+year                                                                              R11          1
+update_flag                                                                       R2.0      1bit
+_lcd_x                                                                            R10          1
+_lcd_y                                                                            R13          1
+_lcd_maxx                                                                         R12          1
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+timer1_compa_isr                                                                  0x0008A     23
+main                                                                              0x000A1    130
+rtc_init                                                                          0x00123     25
+rtc_get_time                                                                      0x0013C     25
+rtc_set_time                                                                      0x00155     13
+rtc_get_date                                                                      0x00162     27
+rtc_set_date                                                                      0x0017D     17
+_lcd_write_nibble_G101                                                            0x0018E     20
+_lcd_write_data                                                                   0x001A2     12
+lcd_gotoxy                                                                        0x001AE     13
+lcd_clear                                                                         0x001BB     12
+lcd_putchar                                                                       0x001C7     21
+lcd_puts                                                                          0x001DC     17
+lcd_init                                                                          0x001ED     46
+put_buff_G102                                                                     0x0021B     64
+_print_G102                                                                       0x0025B    308
+sprintf                                                                           0x0038F     52
+bcd2bin                                                                           0x003C3     13
+bin2bcd                                                                           0x003D0     10
+strlen                                                                            0x003DA     12
+strlenf                                                                           0x003E6     13
